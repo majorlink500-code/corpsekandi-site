@@ -8,7 +8,7 @@
 <style>
 
 *{
-    font-family:"Comic Sans MS",cursive,sans-serif;
+    font-family:"Comic Sans MS", cursive, sans-serif;
     box-sizing:border-box;
 }
 
@@ -40,8 +40,8 @@ h1{
     margin:30px 0 10px 0;
     color:#ff00ff;
     text-shadow:
-        4px 4px 0 black,
-        -2px -2px 0 black;
+    4px 4px 0 black,
+    -2px -2px 0 black;
 }
 
 .subtitle{
@@ -96,14 +96,21 @@ marquee{
     color:#39ff14;
 }
 
+.poster{
+    max-width:100%;
+    height:auto;
+    display:block;
+    margin:auto;
+}
+
 .footer{
     margin:40px 20px;
     color:#ff00ff;
     font-size:1.5rem;
     font-weight:bold;
     text-shadow:
-        2px 2px 0 black,
-        0 0 10px #ff00ff;
+    2px 2px 0 black,
+    0 0 10px #ff00ff;
     animation:flash .4s infinite;
 }
 
@@ -119,11 +126,9 @@ marquee{
     font-weight:bold;
     animation:flash .4s infinite;
     text-shadow:
-        2px 2px #ff00ff,
-        4px 4px black;
+    2px 2px #ff00ff,
+    4px 4px black;
 }
-
-/* MOBILE FIXES */
 
 @media (max-width:768px){
 
@@ -134,12 +139,11 @@ marquee{
 
     .banner{
         font-size:1.2rem;
-        padding:10px;
     }
 
     .subtitle{
         font-size:1rem;
-        padding:0 15px;
+        padding:0 10px;
     }
 
     marquee{
@@ -148,12 +152,6 @@ marquee{
 
     .box{
         width:95%;
-        margin:15px auto;
-        padding:15px;
-    }
-
-    .song{
-        margin:10px 0;
         padding:15px;
     }
 
@@ -169,19 +167,12 @@ marquee{
         display:block;
         width:100%;
         margin:10px 0;
-        padding:15px;
         font-size:1.3rem;
     }
 
     .footer{
         font-size:1rem;
-        padding:0 10px;
     }
-
-    .counter{
-        font-size:1rem;
-    }
-
 }
 
 </style>
@@ -263,6 +254,19 @@ class="link-button"
 href="https://open.spotify.com/artist/4Kz7knFldktPijiOjP2SZi"
 target="_blank">
 SPOTIFY
+</a>
+
+</div>
+
+<div class="box">
+
+<a href="https://soundcloud.com/iimp-333374552" target="_blank">
+
+<img
+src="corpseposter.png"
+alt="Corpsekandi Poster"
+class="poster">
+
 </a>
 
 </div>
